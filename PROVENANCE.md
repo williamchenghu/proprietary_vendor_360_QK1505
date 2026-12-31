@@ -7,7 +7,7 @@ This repository contains the curated, Wi-Fi-only MSM8953 proprietary blob subset
 - **Upstream repository**: [`zeelog/proprietary_vendor_xiaomi`](https://github.com/zeelog/proprietary_vendor_xiaomi)
 - **Upstream branch**: `lineage-21.0` (`mido/`)
 - **Pinned commit SHA**: `d42c8f647fb46a088064cdfb9851484029662171`
-- **Primary blob source**: Fairphone 3 Android 13 (`FP3-REL-6.A.030.0-gms-d57debf7-user`, Vendor Security Patch Level **`2024-08-05`**) + CAF `LA.UM.9.6.2.r1-04200-89xx.0` + `daisy` `a506_zap.*` GPU firmware + `onclite` thermal engine
+- **Primary blob source**: Fairphone 3 Android 13 (`FP3-REL-6.A.030.0-gms-d57debf7-user`, Vendor Security Patch Level **`2024-08-05`**) + CAF `LA.UM.9.6.2.r1-04200-89xx.0` + stock QK1505 `6.0.020` `a506_zap.*` GPU firmware (`QIKU360` / `General QPSA attestation CA1`) + `onclite` thermal engine
 - **Zero 2016 Android 6.0.1 `.so` binaries**: No legacy 360OS 2.0 / Android 6 shared libraries are mixed into this tree. Stock QK1505 board configuration files (`mixer_paths_mtp.xml`, `WCNSS_qcom_cfg.ini`, `sensor_def_qcomdev.conf`, `thermal-engine.conf`, `power_profile.xml`) live in `device/360/QK1505` (and on-device `/persist`, `/vendor/firmware_mnt`, `/vendor/dsp` partitions remain untouched).
 
 ## Payload Summary
@@ -36,7 +36,7 @@ This repository contains the curated, Wi-Fi-only MSM8953 proprietary blob subset
 | Graphics - SDM - from FP3-REL-6.A.030.0-gms-d57debf7-user | 12 | 1.56 | Core MSM8953 / Wi-Fi-only stack |
 | Graphics - Vulkan - from FP3-REL-6.A.030.0-gms-d57debf7-user | 2 | 2.40 | Core MSM8953 / Wi-Fi-only stack |
 | Graphics - from FP3-REL-6.A.030.0-gms-d57debf7-user | 28 | 42.11 | Core MSM8953 / Wi-Fi-only stack |
-| Graphics firmware - from Daisy 10/QKQ1.191002.002/V11.0.21.0.QDLMIXM | 4 | 0.02 | Core MSM8953 / Wi-Fi-only stack |
+| Graphics firmware - from stock QK1505 6.0.020 (`QIKU360` / `General QPSA attestation CA1`) | 4 | 0.02 | Core MSM8953 / Wi-Fi-only stack (OEM-signed `a506_zap` required by QK1505 TrustZone) |
 | Graphics firmware - from LA.UM.9.6.2.r1-04200-89xx.0 | 2 | 0.04 | Core MSM8953 / Wi-Fi-only stack |
 | IRQ Balance - from LA.UM.9.6.2.r1-04200-89xx.0 | 2 | 0.03 | Core MSM8953 / Wi-Fi-only stack |
 | Keystore - from FP3-REL-6.A.030.0-gms-d57debf7-user | 1 | 0.06 | Core MSM8953 / Wi-Fi-only stack |
